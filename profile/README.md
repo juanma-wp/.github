@@ -28,7 +28,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[search-resources-commands](https://github.com/juanma-wp/search-resources-commands)**
   - <small><em>Last commit: [e048936](https://github.com/juanma-wp/search-resources-commands/commit/e0489368efc638009b1a85c38bbc06a4fba763c6) - Implement TypeScript support and refactor resource command functionality by converting JavaScript files to TypeScript, enhancing the Notices component, and updating the command palette helper. Update package.json and package-lock.json with new dependencies and configurations for improved development experience. (January 09, 2026)</em></small>
 - **[juanma-jwt-auth-pro](https://github.com/juanma-wp/juanma-jwt-auth-pro)**: Modern JWT authentication with refresh tokens for WordPress REST API - built for SPAs and mobile apps
-  - <small><em>Last commit: [1bf2959](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/1bf295915e119c71874f2a8528c1d4625249e841) - Update README to include security comparison image for JWT Auth Pro (December 12, 2025)</em></small>
+  - <small><em>Last commit: [243307b](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/243307b2d1554d5eaa86ad217551b0fee6d09fb7) - Merge pull request #18 from juanma-wp/cursor/fix-tests-readme-wp71-0486 (December 04, 2026)</em></small>
 - **[abilities-dashboard](https://github.com/juanma-wp/abilities-dashboard)**: A DataViews-powered explorer for the Abilities API
   - <small><em>Last commit: [476b7d6](https://github.com/juanma-wp/abilities-dashboard/commit/476b7d62294f5cb66dd9bc34c37a9ce971e6a558) - Add snapshot image and update README for Abilities Dashboard plugin (November 02, 2025)</em></small>
 <!-- FEATURED-REPOS:END -->
@@ -36,16 +36,16 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 ## 🔨 What else I've been working on GitHub lately
 
 <!-- RECENT-REPOS:START -->
-- **[auto-floating-toc](https://github.com/juanma-wp/auto-floating-toc)**
-  - <small><em>Last commit: [6321b85](https://github.com/juanma-wp/auto-floating-toc/commit/6321b850e65ca2fdfb1baaf090ee64a76a6fef21) - Release 1.0.1: fix floating TOC placement (December 03, 2026)</em></small>
+- **[auto-floating-toc](https://github.com/juanma-wp/auto-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
+  - <small><em>Last commit: [1723bae](https://github.com/juanma-wp/auto-floating-toc/commit/1723bae53609010478abf9505d285be7fe5d6f78) - Merge pull request #18 from juanma-wp/cursor/readme-badges-9723 (December 04, 2026)</em></small>
+- **[juanma-codes-theme](https://github.com/juanma-wp/juanma-codes-theme)**
+  - <small><em>Last commit: [a7b1023](https://github.com/juanma-wp/juanma-codes-theme/commit/a7b1023a3e41acf408c813b813b513bca9f4725b) - Initial commit (December 04, 2026)</em></small>
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [d74d25e](https://github.com/juanma-wp/.github/commit/d74d25e388be265ccdbb5f43fe213a887d05a7ac) - Update README with latest posts (December 02, 2026)</em></small>
+  - <small><em>Last commit: [ce75349](https://github.com/juanma-wp/.github/commit/ce75349a82d9a749f3b718a52aacccce18413fe6) - Update README with latest posts (December 03, 2026)</em></small>
 - **[wp-trac-triager](https://github.com/juanma-wp/wp-trac-triager)**
   - <small><em>Last commit: [aeee8ab](https://github.com/juanma-wp/wp-trac-triager/commit/aeee8ab5508b38fce9efa01eb922141f8348229e) - Release 1.9.0 with automatic next-major release tracking (September 22, 2026)</em></small>
-- **[wpds-demo](https://github.com/juanma-wp/wpds-demo)**: The WordPress Design System used outside WordPress: Vite + React + TypeScript, no WordPress, no Gutenberg checkout. Plus an audit of what got in the way.
-  - <small><em>Last commit: [a6432b4](https://github.com/juanma-wp/wpds-demo/commit/a6432b495d1ac6cf40bf82ef22d4dca01d502081) - Publish the brief the demo was built from (September 03, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
@@ -58,9 +58,9 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 93 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 146,774 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 146,845 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiety had its own agenda. Most second brain tools ignore the fact that your brain doesn't work in isolation: your body and your mental health are part of the system too. This crew handles all three: knowledge, nutrition, and mental wellness.
-  - <small><em>Shell • ⭐ 3,939 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,940 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
