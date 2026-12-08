@@ -22,11 +22,11 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 
 <!-- FEATURED-REPOS:START -->
 - **[juanma-jwt-auth-pro](https://github.com/juanma-wp/juanma-jwt-auth-pro)**: Modern JWT authentication with refresh tokens for WordPress REST API - built for SPAs and mobile apps
-  - <small><em>Last commit: [d55b515](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/d55b51515dd37faf796277f5298fd6f1771c185e) - Merge pull request #19 from juanma-wp/cursor/restore-readme-badges-0486 (December 04, 2026)</em></small>
+  - <small><em>Last commit: [e8cba70](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/e8cba703495bb58ecfd32d3e897b11ffb21b7ac3) - Merge pull request #21 from juanma-wp/cursor/fix-admin-ttl-and-secret-27a6 (December 07, 2026)</em></small>
 - **[streams](https://github.com/juanma-wp/streams)**: Compilation of videos and resources of streams done by https://www.youtube.com/@juanmacodes
   - <small><em>Last commit: [70a5a43](https://github.com/juanma-wp/streams/commit/70a5a43d363a761a94ee85f00c1afe1aa642f06a) - Remove redundant line and ensure proper formatting in README.md for the session on 2026-02-20, enhancing clarity of resource links. (February 21, 2026)</em></small>
 - **[wordpress-org-mcp](https://github.com/juanma-wp/wordpress-org-mcp)**: A Model Context Protocol (MCP) server that enables Claude Code to analyze, download, and compare WordPress.org plugins with your local plugins. Read https://juanma.codes/2025/09/25/my-first-mcp-server-wordpress-plugin-directory-for-llms/ for more info.
-  - <small><em>Last updated: March 06, 2026</em></small>
+  - <small><em>Last commit: [21344ca](https://github.com/juanma-wp/wordpress-org-mcp/commit/21344ca6a0a9d3f6154f2fca91db5d7127eee341) - Refactor Jest configuration and enhance testing structure for MCP server (October 01, 2025)</em></small>
 - **[search-resources-commands](https://github.com/juanma-wp/search-resources-commands)**
   - <small><em>Last commit: [e048936](https://github.com/juanma-wp/search-resources-commands/commit/e0489368efc638009b1a85c38bbc06a4fba763c6) - Implement TypeScript support and refactor resource command functionality by converting JavaScript files to TypeScript, enhancing the Notices component, and updating the command palette helper. Update package.json and package-lock.json with new dependencies and configurations for improved development experience. (January 09, 2026)</em></small>
 - **[abilities-dashboard](https://github.com/juanma-wp/abilities-dashboard)**: A DataViews-powered explorer for the Abilities API
@@ -37,13 +37,13 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 
 <!-- RECENT-REPOS:START -->
 - **[auto-floating-toc](https://github.com/juanma-wp/auto-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
-  - <small><em>Last commit: [1723bae](https://github.com/juanma-wp/auto-floating-toc/commit/1723bae53609010478abf9505d285be7fe5d6f78) - Merge pull request #18 from juanma-wp/cursor/readme-badges-9723 (December 04, 2026)</em></small>
+  - <small><em>Last commit: [3c6d85f](https://github.com/juanma-wp/auto-floating-toc/commit/3c6d85fc1de68f76295fb04b07723d1acc9ccd45) - Merge pull request #24 from juanma-wp/fix/codeowners (December 07, 2026)</em></small>
 - **[juanma-codes-theme](https://github.com/juanma-wp/juanma-codes-theme)**
   - <small><em>Last commit: [a7b1023](https://github.com/juanma-wp/juanma-codes-theme/commit/a7b1023a3e41acf408c813b813b513bca9f4725b) - Initial commit (December 04, 2026)</em></small>
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [7154b85](https://github.com/juanma-wp/.github/commit/7154b859fd7c5dda837a3510ec92c890c0e248d7) - Update README with latest posts (December 06, 2026)</em></small>
+  - <small><em>Last commit: [97a7aec](https://github.com/juanma-wp/.github/commit/97a7aec06cb3fa824240ee65e38952eef6f1e23a) - Update README with latest posts (December 07, 2026)</em></small>
 - **[wp-trac-triager](https://github.com/juanma-wp/wp-trac-triager)**
   - <small><em>Last commit: [aeee8ab](https://github.com/juanma-wp/wp-trac-triager/commit/aeee8ab5508b38fce9efa01eb922141f8348229e) - Release 1.9.0 with automatic next-major release tracking (September 22, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
@@ -56,11 +56,11 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[podo/design-agent-skills](https://github.com/podo/design-agent-skills)**: Design Skills for Agents
   - <small><em>JavaScript • ⭐ 40 • Starred on October 01, 2026</em></small>
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
-  - <small><em>JavaScript • ⭐ 93 • Starred on September 18, 2026</em></small>
+  - <small><em>JavaScript • ⭐ 94 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 147,103 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 147,196 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,942 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,948 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
