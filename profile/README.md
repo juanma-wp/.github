@@ -24,7 +24,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[wordpress-org-mcp](https://github.com/juanma-wp/wordpress-org-mcp)**: A Model Context Protocol (MCP) server that enables Claude Code to analyze, download, and compare WordPress.org plugins with your local plugins. Available as an NPM package at https://www.npmjs.com/package/wordpress-org-mcp-server
   - <small><em>Last commit: [ba97c95](https://github.com/juanma-wp/wordpress-org-mcp/commit/ba97c95069e97c5c7214e97094ac7448c6484e2a) - fix: address Semgrep security findings (#12) (December 11, 2026)</em></small>
 - **[juanma-jwt-auth-pro](https://github.com/juanma-wp/juanma-jwt-auth-pro)**: Modern JWT authentication with refresh tokens for WordPress REST API - built for SPAs and mobile apps
-  - <small><em>Last commit: [3783af1](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/3783af187df8258845d08e47786cb72b6f7450e1) - docs: explain inspecting Playground session records (#55) (December 11, 2026)</em></small>
+  - <small><em>Last commit: [3b821e6](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/3b821e620def57ebb14858d15030f165755b985b) - Merge pull request #65 from juanma-wp/release/1.4.2 (December 12, 2026)</em></small>
 - **[streams](https://github.com/juanma-wp/streams)**: Compilation of videos and resources of streams done by https://www.youtube.com/@juanmacodes
   - <small><em>Last commit: [70a5a43](https://github.com/juanma-wp/streams/commit/70a5a43d363a761a94ee85f00c1afe1aa642f06a) - Remove redundant line and ensure proper formatting in README.md for the session on 2026-02-20, enhancing clarity of resource links. (February 21, 2026)</em></small>
 - **[search-resources-commands](https://github.com/juanma-wp/search-resources-commands)**
@@ -45,7 +45,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [34476d8](https://github.com/juanma-wp/.github/commit/34476d8fad4747884c0d5871cbfddd7112564cda) - Update README with latest posts (December 10, 2026)</em></small>
+  - <small><em>Last commit: [77858f3](https://github.com/juanma-wp/.github/commit/77858f3c43489ca508fce53f99db1ca7e99c063f) - Update README with latest posts (December 11, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
@@ -58,9 +58,9 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 147,627 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 147,712 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,960 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,964 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
