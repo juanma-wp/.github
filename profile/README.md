@@ -36,16 +36,16 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 ## 🔨 What else I've been working on GitHub lately
 
 <!-- RECENT-REPOS:START -->
+- **[juanma-floating-toc](https://github.com/juanma-wp/juanma-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
+  - <small><em>Last commit: [d450fd1](https://github.com/juanma-wp/juanma-floating-toc/commit/d450fd1c149336aced8c77e4845cb6b238cd3aea) - docs: point repository links at juanma-wp/juanma-floating-toc (December 15, 2026)</em></small>
 - **[juanma-jwt-auth-pro-examples](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples)**
   - <small><em>Last commit: [b02d0fe](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples/commit/b02d0fe0dfbc5f660175a4a5954b1617e002daa3) - Merge pull request #4 from juanma-wp/harbor/revoke-all-access-tokens (December 10, 2026)</em></small>
-- **[auto-floating-toc](https://github.com/juanma-wp/auto-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
-  - <small><em>Last commit: [3c6d85f](https://github.com/juanma-wp/auto-floating-toc/commit/3c6d85fc1de68f76295fb04b07723d1acc9ccd45) - Merge pull request #24 from juanma-wp/fix/codeowners (December 07, 2026)</em></small>
 - **[juanma-codes-theme](https://github.com/juanma-wp/juanma-codes-theme)**
   - <small><em>Last commit: [a7b1023](https://github.com/juanma-wp/juanma-codes-theme/commit/a7b1023a3e41acf408c813b813b513bca9f4725b) - Initial commit (December 04, 2026)</em></small>
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [caf909f](https://github.com/juanma-wp/.github/commit/caf909f65619a662f72cabe2a4a5c819cc4fb185) - Update README with latest posts (December 13, 2026)</em></small>
+  - <small><em>Last commit: [72fc5fb](https://github.com/juanma-wp/.github/commit/72fc5fb4dab69380e81d6f34b9b9344391ab6a0c) - Update README with latest posts (December 14, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
@@ -54,11 +54,11 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[CAOShurong/coldshelf](https://github.com/CAOShurong/coldshelf)**: Private offline drive catalog: search unplugged disks, snapshots, hashes, and QR labels.
   - <small><em>Go • ⭐ 9 • Starred on October 18, 2026</em></small>
 - **[podo/design-agent-skills](https://github.com/podo/design-agent-skills)**: Design Skills for Agents
-  - <small><em>JavaScript • ⭐ 41 • Starred on October 01, 2026</em></small>
+  - <small><em>JavaScript • ⭐ 42 • Starred on October 01, 2026</em></small>
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 148,060 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 148,171 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
   - <small><em>Shell • ⭐ 3,968 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
