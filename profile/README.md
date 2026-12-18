@@ -45,7 +45,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [519a483](https://github.com/juanma-wp/.github/commit/519a483caf6d333a9f5c40b0231da32828958c87) - Update README with latest posts (December 16, 2026)</em></small>
+  - <small><em>Last commit: [78e1a2e](https://github.com/juanma-wp/.github/commit/78e1a2ebab8fab67be58c41ab537aa8bc462b302) - Update README with latest posts (December 17, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
@@ -58,9 +58,9 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 148,292 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 148,376 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,974 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,975 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
