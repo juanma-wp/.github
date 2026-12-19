@@ -24,7 +24,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[wordpress-org-mcp](https://github.com/juanma-wp/wordpress-org-mcp)**: A Model Context Protocol (MCP) server that enables Claude Code to analyze, download, and compare WordPress.org plugins with your local plugins. Available as an NPM package at https://www.npmjs.com/package/wordpress-org-mcp-server
   - <small><em>Last commit: [d67ff9d](https://github.com/juanma-wp/wordpress-org-mcp/commit/d67ff9d9085f94d1d8fa203224991ae76291ba73) - docs: show how to choose a plugin for a task (#14) (December 16, 2026)</em></small>
 - **[juanma-jwt-auth-pro](https://github.com/juanma-wp/juanma-jwt-auth-pro)**: Modern JWT authentication with refresh tokens for WordPress REST API - built for SPAs and mobile apps
-  - <small><em>Last commit: [a51f4f4](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/a51f4f4813626d6de6b09e7fe3fa33962f096c49) - docs: publish the passkeys sign-in guide (#74) (December 16, 2026)</em></small>
+  - <small><em>Last commit: [7f8b341](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/7f8b341fe72cdc4ff08d406bc1ced55355be256b) - Merge pull request #76 from juanma-wp/cursor/email-otp-signin-7b4f (December 18, 2026)</em></small>
 - **[streams](https://github.com/juanma-wp/streams)**: Compilation of videos and resources of streams done by https://www.youtube.com/@juanmacodes
   - <small><em>Last commit: [70a5a43](https://github.com/juanma-wp/streams/commit/70a5a43d363a761a94ee85f00c1afe1aa642f06a) - Remove redundant line and ensure proper formatting in README.md for the session on 2026-02-20, enhancing clarity of resource links. (February 21, 2026)</em></small>
 - **[search-resources-commands](https://github.com/juanma-wp/search-resources-commands)**
@@ -45,22 +45,22 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [78e1a2e](https://github.com/juanma-wp/.github/commit/78e1a2ebab8fab67be58c41ab537aa8bc462b302) - Update README with latest posts (December 17, 2026)</em></small>
+  - <small><em>Last commit: [e615c00](https://github.com/juanma-wp/.github/commit/e615c0011aee52a3ecd801293fd8ed9fde70ffe5) - Update README with latest posts (December 18, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
 
 <!-- STARRED-REPOS:START -->
 - **[CAOShurong/coldshelf](https://github.com/CAOShurong/coldshelf)**: Private offline drive catalog: search unplugged disks, snapshots, hashes, and QR labels.
-  - <small><em>Go • ⭐ 10 • Starred on October 18, 2026</em></small>
+  - <small><em>Go • ⭐ 11 • Starred on October 18, 2026</em></small>
 - **[podo/design-agent-skills](https://github.com/podo/design-agent-skills)**: Design Skills for Agents
-  - <small><em>JavaScript • ⭐ 44 • Starred on October 01, 2026</em></small>
+  - <small><em>JavaScript • ⭐ 45 • Starred on October 01, 2026</em></small>
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 148,376 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 148,516 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,975 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,976 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
