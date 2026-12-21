@@ -24,7 +24,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[wordpress-org-mcp](https://github.com/juanma-wp/wordpress-org-mcp)**: A Model Context Protocol (MCP) server that enables Claude Code to analyze, download, and compare WordPress.org plugins with your local plugins. Available as an NPM package at https://www.npmjs.com/package/wordpress-org-mcp-server
   - <small><em>Last commit: [d67ff9d](https://github.com/juanma-wp/wordpress-org-mcp/commit/d67ff9d9085f94d1d8fa203224991ae76291ba73) - docs: show how to choose a plugin for a task (#14) (December 16, 2026)</em></small>
 - **[juanma-jwt-auth-pro](https://github.com/juanma-wp/juanma-jwt-auth-pro)**: Modern JWT authentication with refresh tokens for WordPress REST API - built for SPAs and mobile apps
-  - <small><em>Last commit: [7f8b341](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/7f8b341fe72cdc4ff08d406bc1ced55355be256b) - Merge pull request #76 from juanma-wp/cursor/email-otp-signin-7b4f (December 18, 2026)</em></small>
+  - <small><em>Last commit: [0302c06](https://github.com/juanma-wp/juanma-jwt-auth-pro/commit/0302c06be80eb6958f81ead5e89913b9736cf5d2) - fix: generate the docs sidebar from pages and section anchors (#75) (December 20, 2026)</em></small>
 - **[streams](https://github.com/juanma-wp/streams)**: Compilation of videos and resources of streams done by https://www.youtube.com/@juanmacodes
   - <small><em>Last commit: [70a5a43](https://github.com/juanma-wp/streams/commit/70a5a43d363a761a94ee85f00c1afe1aa642f06a) - Remove redundant line and ensure proper formatting in README.md for the session on 2026-02-20, enhancing clarity of resource links. (February 21, 2026)</em></small>
 - **[search-resources-commands](https://github.com/juanma-wp/search-resources-commands)**
@@ -39,28 +39,28 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[juanma-floating-toc](https://github.com/juanma-wp/juanma-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
   - <small><em>Last commit: [d450fd1](https://github.com/juanma-wp/juanma-floating-toc/commit/d450fd1c149336aced8c77e4845cb6b238cd3aea) - docs: point repository links at juanma-wp/juanma-floating-toc (December 15, 2026)</em></small>
 - **[juanma-jwt-auth-pro-examples](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples)**
-  - <small><em>Last commit: [0ca953a](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples/commit/0ca953a7abb2135d212978fbdcf4eb1a45de98f5) - Add passkey sign-in to Fieldnote (#5) (December 16, 2026)</em></small>
+  - <small><em>Last commit: [13a0e77](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples/commit/13a0e772d5873da65ad426d58c163ab48a2e8e49) - feat: add Email OTP and passkey pairing to Fieldnote (#6) (December 20, 2026)</em></small>
 - **[juanma-codes-theme](https://github.com/juanma-wp/juanma-codes-theme)**
   - <small><em>Last commit: [a7b1023](https://github.com/juanma-wp/juanma-codes-theme/commit/a7b1023a3e41acf408c813b813b513bca9f4725b) - Initial commit (December 04, 2026)</em></small>
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
 - **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [d96cef8](https://github.com/juanma-wp/.github/commit/d96cef875134c5683b0a0f2b2cc702d9deb69f3b) - Update README with latest posts (December 19, 2026)</em></small>
+  - <small><em>Last commit: [d9c26d9](https://github.com/juanma-wp/.github/commit/d9c26d92900782b47c4c20860b6cc291fa2cd83e) - Update README with latest posts (December 20, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
 
 <!-- STARRED-REPOS:START -->
 - **[CAOShurong/coldshelf](https://github.com/CAOShurong/coldshelf)**: Private offline drive catalog: search unplugged disks, snapshots, hashes, and QR labels.
-  - <small><em>Go • ⭐ 11 • Starred on October 18, 2026</em></small>
+  - <small><em>Go • ⭐ 12 • Starred on October 18, 2026</em></small>
 - **[podo/design-agent-skills](https://github.com/podo/design-agent-skills)**: Design Skills for Agents
   - <small><em>JavaScript • ⭐ 46 • Starred on October 01, 2026</em></small>
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 148,596 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 148,714 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,978 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,980 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
