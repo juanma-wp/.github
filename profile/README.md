@@ -36,8 +36,6 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 ## 🔨 What else I've been working on GitHub lately
 
 <!-- RECENT-REPOS:START -->
-- **[todostuslibros-cli](https://github.com/juanma-wp/todostuslibros-cli)**
-  - <small><em>Last commit: [d9a1652](https://github.com/juanma-wp/todostuslibros-cli/commit/d9a16527e0433b6d564f726c0432d24fb96f854d) - Initial commit (December 22, 2026)</em></small>
 - **[juanma-floating-toc](https://github.com/juanma-wp/juanma-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
   - <small><em>Last commit: [d450fd1](https://github.com/juanma-wp/juanma-floating-toc/commit/d450fd1c149336aced8c77e4845cb6b238cd3aea) - docs: point repository links at juanma-wp/juanma-floating-toc (December 15, 2026)</em></small>
 - **[juanma-jwt-auth-pro-examples](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples)**
@@ -46,6 +44,8 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
   - <small><em>Last commit: [a7b1023](https://github.com/juanma-wp/juanma-codes-theme/commit/a7b1023a3e41acf408c813b813b513bca9f4725b) - Initial commit (December 04, 2026)</em></small>
 - **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
   - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
+- **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
+  - <small><em>Last commit: [6ab88c4](https://github.com/juanma-wp/.github/commit/6ab88c4804bf0bd9d9a044e898e38333269a31ab) - Update README with latest posts (December 24, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
@@ -58,9 +58,9 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 149,170 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 149,297 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,987 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,991 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
