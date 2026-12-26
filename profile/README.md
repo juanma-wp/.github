@@ -36,31 +36,31 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 ## 🔨 What else I've been working on GitHub lately
 
 <!-- RECENT-REPOS:START -->
+- **[template-ts-mcp](https://github.com/juanma-wp/template-ts-mcp)**
+  - <small><em>Last commit: [c272b7e](https://github.com/juanma-wp/template-ts-mcp/commit/c272b7ee00b9ae4bf7b6e456752142ebfbbea9a7) - Add TypeScript MCP server template with quality and security gates (#1) (December 25, 2026)</em></small>
+- **[template-chrome-extension](https://github.com/juanma-wp/template-chrome-extension)**
+  - <small><em>Last commit: [5eae61b](https://github.com/juanma-wp/template-chrome-extension/commit/5eae61b0070d982e67c33db777b1b64ab5865586) - Add generic Manifest V3 Chrome extension template (#1) (December 25, 2026)</em></small>
+- **[template-wp-plugin](https://github.com/juanma-wp/template-wp-plugin)**
+  - <small><em>Last commit: [a1d6f64](https://github.com/juanma-wp/template-wp-plugin/commit/a1d6f642127809753e64a6ef69b28a62c75111a7) - Add agent-ready WordPress plugin template (#1) (December 25, 2026)</em></small>
 - **[juanma-floating-toc](https://github.com/juanma-wp/juanma-floating-toc)**: A WordPress plugin that builds a table of contents from post headings and shows a floating copy while you read.
   - <small><em>Last commit: [d450fd1](https://github.com/juanma-wp/juanma-floating-toc/commit/d450fd1c149336aced8c77e4845cb6b238cd3aea) - docs: point repository links at juanma-wp/juanma-floating-toc (December 15, 2026)</em></small>
 - **[juanma-jwt-auth-pro-examples](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples)**
   - <small><em>Last commit: [13a0e77](https://github.com/juanma-wp/juanma-jwt-auth-pro-examples/commit/13a0e772d5873da65ad426d58c163ab48a2e8e49) - feat: add Email OTP and passkey pairing to Fieldnote (#6) (December 20, 2026)</em></small>
-- **[juanma-codes-theme](https://github.com/juanma-wp/juanma-codes-theme)**
-  - <small><em>Last commit: [a7b1023](https://github.com/juanma-wp/juanma-codes-theme/commit/a7b1023a3e41acf408c813b813b513bca9f4725b) - Initial commit (December 04, 2026)</em></small>
-- **[command-palette-exploration](https://github.com/juanma-wp/command-palette-exploration)**
-  - <small><em>Last commit: [9c2afc1](https://github.com/juanma-wp/command-palette-exploration/commit/9c2afc1cc5200eff71e8823ac7a457a44e6afcf0) - Refactor LatestPostsCommand and update command registration (January 06, 2026)</em></small>
-- **[.github](https://github.com/juanma-wp/.github)**: Script and a GitHub action to periodically update the profile/README.md dynamically.
-  - <small><em>Last commit: [6ab88c4](https://github.com/juanma-wp/.github/commit/6ab88c4804bf0bd9d9a044e898e38333269a31ab) - Update README with latest posts (December 24, 2026)</em></small>
 <!-- RECENT-REPOS:END -->
 
 ## 👍 What I starred on GitHub lately
 
 <!-- STARRED-REPOS:START -->
 - **[CAOShurong/coldshelf](https://github.com/CAOShurong/coldshelf)**: Private offline drive catalog: search unplugged disks, snapshots, hashes, and QR labels.
-  - <small><em>Go • ⭐ 13 • Starred on October 18, 2026</em></small>
+  - <small><em>Go • ⭐ 14 • Starred on October 18, 2026</em></small>
 - **[podo/design-agent-skills](https://github.com/podo/design-agent-skills)**: Design Skills for Agents
-  - <small><em>JavaScript • ⭐ 47 • Starred on October 01, 2026</em></small>
+  - <small><em>JavaScript • ⭐ 49 • Starred on October 01, 2026</em></small>
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 149,297 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 149,389 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,991 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,994 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
