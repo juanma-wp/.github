@@ -37,7 +37,7 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 
 <!-- RECENT-REPOS:START -->
 - **[wp-playground-docs](https://github.com/juanma-wp/wp-playground-docs)**
-  - <small><em>Last commit: [69b3c92](https://github.com/juanma-wp/wp-playground-docs/commit/69b3c926f99f2ea8c93f89af55a0bc727671fd02) - Merge pull request #10 from juanma-wp/cursor/fix-code-block-copy-markup-31a3 (December 26, 2026)</em></small>
+  - <small><em>Last commit: [b20465a](https://github.com/juanma-wp/wp-playground-docs/commit/b20465a37c73fa85c2ec6105e464c34db2424b4d) - Merge pull request #17 from juanma-wp/cursor/strikethrough-inline-formats-9c1a (December 27, 2026)</em></small>
 - **[template-chrome-extension](https://github.com/juanma-wp/template-chrome-extension)**
   - <small><em>Last commit: [d2a78cc](https://github.com/juanma-wp/template-chrome-extension/commit/d2a78cc3064ab17f52071025056ee6a19f12aa1a) - Keep product docs in docs/ and sync the store listing (#3) (December 26, 2026)</em></small>
 - **[template-wp-plugin](https://github.com/juanma-wp/template-wp-plugin)**
@@ -58,9 +58,9 @@ Most of my recent work happens under the [`juanma-wp`](https://github.com/juanma
 - **[mutonby/vibetube](https://github.com/mutonby/vibetube)**: Desktop multicam recorder for macOS: records your screen and webcam in sync, then Claude Code or Codex edits the final video — shot selection, subtitles, graphics and SFX.
   - <small><em>JavaScript • ⭐ 95 • Starred on September 18, 2026</em></small>
 - **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**: 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-  - <small><em>Python • ⭐ 149,525 • Starred on September 18, 2026</em></small>
+  - <small><em>Python • ⭐ 149,679 • Starred on September 18, 2026</em></small>
 - **[gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)**: Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
-  - <small><em>Shell • ⭐ 3,994 • Starred on September 16, 2026</em></small>
+  - <small><em>Shell • ⭐ 3,997 • Starred on September 16, 2026</em></small>
 <!-- STARRED-REPOS:END -->
 
 
